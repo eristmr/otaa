@@ -17,7 +17,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: url("images/otaa.jpg") center/cover no-repeat;
+  background: url("images/OTAA.jpg") center/cover no-repeat;
   opacity: 1;
   transition: opacity 0.6s ease;
   z-index: 0;
@@ -462,4 +462,5 @@ html.dark .enstalasyon-subtitle{ color: #aaa; }
   text-align: center;
   z-index: 5;
 }
+
 
